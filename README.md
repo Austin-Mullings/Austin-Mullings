@@ -25,4 +25,4 @@ Claude assisted me with writing and constructing the code.
 
 ## Contact
 
-austinmullings33@gmail.com
+[LinkedIn](https://www.linkedin.com/in/austin-mullings-5ba087351) · austinmullings33@gmail.com
